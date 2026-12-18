@@ -31,10 +31,10 @@ METRICS_PATH = ROOT / "models" / "metrics.json"
 
 PROJECT_META = {
     "project_name": "Neurova",
-    "team_name": "[TEAM NAME]",
-    "team_members": [],
+    "team_name": "NEUROVA",
+    "team_members": " Subhodip Khan , Rajdeep Bhattacharyya , Ankita Paul ",
     "copyright_year": 2026,
-    "copyright_holder": "[TEAM NAME]",
+    "copyright_holder": "NEUROVA",
     "license_name": "MIT License",
     "repo_url": "https://github.com/rajdeepbhattacharyya25-pixel/neurova",
 }
